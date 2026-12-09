@@ -26,7 +26,7 @@ HSPG2-COAD-Genetics-and-Transcriptomics/
 ├── hspg2_bamhi_association_results.csv        # Summary table of ORs, 95% CIs, and p-values
 ├── hspg2_forest_plot.png                      # Odds Ratio forest plot across genetic models
 ├── top15_coad_genes.png                       # Top predictive genes from Random Forest
-└── coad_kegg_pathways.png'''                  # Enriched KEGG pathways dot plot
+└── coad_kegg_pathways.png```                  # Enriched KEGG pathways dot plot
 
 Key Findings
 1. HSPG2 BamHI Case-Control Association
