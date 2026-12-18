@@ -26,7 +26,7 @@ Genotype counts:
 | Recessive | GG vs TG+TT | 0.71 (0.37-1.37) | 0.3198 |
 | Allelic | G vs T | 0.72 (0.45-1.15) | 0.1893 |
 
-95% confidence intervals use the log odds ratio with 0.5 added to each cell in the standard error. The full table is in `HSPG2_BamHI_association_results.csv`.
+95% confidence intervals use the log odds ratio with 0.5 added to each cell in the standard error. The full table is in `hspg2_bamhi_association_results.csv`.
 
 ![Odds-ratio forest plot](hspg2_forest_plot.png)
 
@@ -48,7 +48,7 @@ Genotype counts deviate from Hardy-Weinberg equilibrium in controls (p = 0.0003)
 HSPG2-COAD-Genetics-and-Transcriptomics/
 ├── README.md
 ├── 01_hspg2_cohort_association.ipynb       # HWE, Fisher's exact tests, odds ratios and forest plot
-├── HSPG2_BamHI_association_results.csv     # ORs, 95% CIs and p-values
+├── hspg2_bamhi_association_results.csv     # ORs, 95% CIs and p-values
 └── hspg2_forest_plot.png                   # Odds-ratio forest plot
 ```
 
